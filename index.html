@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Google Anti-Gravity Futuristic Gadgets — Browse and purchase smart glasses, AI assistants, holographic displays, smartwatches, drones, and more.">
+    <title>Google Anti-Gravity Futuristic Gadgets</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Material Icons -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===================== HEADER / NAVIGATION ===================== -->
+    <header id="header">
+        <nav class="navbar">
+            <a href="#home" class="logo">
+                <span class="logo-icon material-icons-round">rocket_launch</span>
+                <span class="logo-text">Anti<span class="accent">Gravity</span></span>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#shop" class="nav-link">Shop</a></li>
+                <li><a href="#categories" class="nav-link">Categories</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="cart-btn" id="cartBtn" aria-label="Open cart">
+                    <span class="material-icons-round">shopping_cart</span>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button class="mobile-menu-btn" id="menuBtn" aria-label="Toggle menu">
+                    <span class="material-icons-round">menu</span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ===================== HERO SECTION ===================== -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="hero-badge">🚀 Next-Gen Technology</p>
+            <h1 class="hero-title">Experience the<br><span class="gradient-text">Future Today</span></h1>
+            <p class="hero-subtitle">Discover cutting-edge gadgets powered by innovation and designed for tomorrow. From AI assistants to holographic displays — the future is now at your fingertips.</p>
+            <div class="hero-buttons">
+                <a href="#shop" class="btn btn-primary">
+                    <span class="material-icons-round">storefront</span> Shop Now
+                </a>
+                <a href="#about" class="btn btn-outline">Learn More</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">500+</span>
+                    <span class="stat-label">Products</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">50K+</span>
+                    <span class="stat-label">Customers</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">4.9</span>
+                    <span class="stat-label">Rating</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="floating-card card-1">
+                <span class="material-icons-round">visibility</span>
+                <p>Smart Glasses</p>
+            </div>
+            <div class="floating-card card-2">
+                <span class="material-icons-round">smart_toy</span>
+                <p>AI Assistant</p>
+            </div>
+            <div class="floating-card card-3">
+                <span class="material-icons-round">view_in_ar</span>
+                <p>Holographic Display</p>
+            </div>
+            <div class="floating-card card-4">
+                <span class="material-icons-round">watch</span>
+                <p>Smartwatch</p>
+            </div>
+            <div class="floating-card card-5">
+                <span class="material-icons-round">flight</span>
+                <p>Drone</p>
+            </div>
+            <div class="hero-orb orb-1"></div>
+            <div class="hero-orb orb-2"></div>
+            <div class="hero-orb orb-3"></div>
+        </div>
+    </section>
+
+    <!-- ===================== CATEGORIES SECTION ===================== -->
+    <section id="categories" class="categories">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-tag">Browse by Category</p>
+                <h2 class="section-title">Explore Our <span class="gradient-text">Collections</span></h2>
+            </div>
+            <div class="category-grid">
+                <div class="category-card" data-category="glasses">
+                    <span class="material-icons-round">visibility</span>
+                    <h3>Smart Glasses</h3>
+                    <p>AR-powered wearables</p>
+                </div>
+                <div class="category-card" data-category="ai">
+                    <span class="material-icons-round">smart_toy</span>
+                    <h3>AI Assistants</h3>
+                    <p>Intelligent companions</p>
+                </div>
+                <div class="category-card" data-category="holographic">
+                    <span class="material-icons-round">view_in_ar</span>
+                    <h3>Holographic Displays</h3>
+                    <p>3D visual technology</p>
+                </div>
+                <div class="category-card" data-category="watches">
+                    <span class="material-icons-round">watch</span>
+                    <h3>Smartwatches</h3>
+                    <p>Wrist-worn innovation</p>
+                </div>
+                <div class="category-card" data-category="drones">
+                    <span class="material-icons-round">flight</span>
+                    <h3>Drones</h3>
+                    <p>Aerial technology</p>
+                </div>
+                <div class="category-card" data-category="audio">
+                    <span class="material-icons-round">headphones</span>
+                    <h3>Neural Audio</h3>
+                    <p>Immersive sound</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== SHOP SECTION ===================== -->
+    <section id="shop" class="shop">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-tag">Our Products</p>
+                <h2 class="section-title">Futuristic <span class="gradient-text">Gadgets</span></h2>
+            </div>
+
+            <!-- Filters -->
+            <div class="shop-filters">
+                <div class="filter-group">
+                    <label for="categoryFilter">Category</label>
+                    <select id="categoryFilter">
+                        <option value="all">All Categories</option>
+                        <option value="glasses">Smart Glasses</option>
+                        <option value="ai">AI Assistants</option>
+                        <option value="holographic">Holographic Displays</option>
+                        <option value="watches">Smartwatches</option>
+                        <option value="drones">Drones</option>
+                        <option value="audio">Neural Audio</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="priceFilter">Price Range</label>
+                    <select id="priceFilter">
+                        <option value="all">All Prices</option>
+                        <option value="0-200">Under $200</option>
+                        <option value="200-500">$200 — $500</option>
+                        <option value="500-1000">$500 — $1,000</option>
+                        <option value="1000-99999">$1,000+</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="ratingFilter">Rating</label>
+                    <select id="ratingFilter">
+                        <option value="all">All Ratings</option>
+                        <option value="4.5">4.5+ ★</option>
+                        <option value="4">4+ ★</option>
+                        <option value="3">3+ ★</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="sortFilter">Sort By</label>
+                    <select id="sortFilter">
+                        <option value="default">Default</option>
+                        <option value="price-low">Price: Low → High</option>
+                        <option value="price-high">Price: High → Low</option>
+                        <option value="rating">Top Rated</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Product Grid (populated by JS) -->
+            <div class="product-grid" id="productGrid">
+                <!-- Products will be injected here by JavaScript -->
+            </div>
+            <p class="no-results" id="noResults" style="display:none;">No products match your filters. Try adjusting your criteria.</p>
+        </div>
+    </section>
+
+    <!-- ===================== ABOUT SECTION ===================== -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-tag">Who We Are</p>
+                <h2 class="section-title">About <span class="gradient-text">Anti-Gravity</span></h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <h3>The Rise of Futuristic Technology</h3>
+                    <p>We live in an era defined by unprecedented technological advancement. From artificial intelligence reshaping industries to augmented reality transforming everyday interactions, innovation has become the cornerstone of modern civilization. At Google Anti-Gravity Futuristic Gadgets, we stand at the forefront of this revolution, curating the most advanced consumer technology the world has to offer.</p>
+
+                    <h3>Innovation in Daily Life</h3>
+                    <p>Technology is no longer confined to laboratories and corporate offices — it has seamlessly integrated into the fabric of our daily lives. Smart wearables monitor our health, AI assistants manage our schedules, and holographic displays redefine entertainment and communication. We believe that access to cutting-edge technology should not be a privilege but a universal right.</p>
+                </div>
+                <div class="about-cards">
+                    <div class="about-card mission">
+                        <span class="material-icons-round">flag</span>
+                        <h4>Our Mission</h4>
+                        <p>Making future technology accessible to everyone. We bridge the gap between innovation and everyday use, delivering premium futuristic gadgets with exceptional quality and unparalleled customer service.</p>
+                    </div>
+                    <div class="about-card vision">
+                        <span class="material-icons-round">lightbulb</span>
+                        <h4>Our Vision</h4>
+                        <p>Creating a smarter, connected world where technology empowers individuals and communities. We envision a future where breakthrough innovations enhance human potential and foster global connectivity.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CONTACT SECTION ===================== -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-tag">Get In Touch</p>
+                <h2 class="section-title">Contact <span class="gradient-text">Us</span></h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="info-card">
+                        <span class="material-icons-round">location_on</span>
+                        <div>
+                            <h4>Our Office</h4>
+                            <p>1600 Amphitheatre Parkway,<br>Mountain View, CA 94043</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <span class="material-icons-round">email</span>
+                        <div>
+                            <h4>Email Us</h4>
+                            <p>support@antigravity.tech</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <span class="material-icons-round">call</span>
+                        <div>
+                            <h4>Call Us</h4>
+                            <p>+1 (800) 555-GRAV</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm" novalidate>
+                    <div class="form-group">
+                        <label for="contactName">Full Name</label>
+                        <input type="text" id="contactName" placeholder="Enter your name" required>
+                        <span class="error-msg" id="nameError"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactEmail">Email Address</label>
+                        <input type="email" id="contactEmail" placeholder="Enter your email" required>
+                        <span class="error-msg" id="emailError"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactMessage">Message</label>
+                        <textarea id="contactMessage" rows="5" placeholder="Write your message..." required></textarea>
+                        <span class="error-msg" id="messageError"></span>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <span class="material-icons-round">send</span> Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== DISCLAIMER ===================== -->
+    <section class="disclaimer">
+        <div class="container">
+            <p><span class="material-icons-round">info</span> <strong>Disclaimer:</strong> This website is a frontend demonstration project. Real-time transactions require secure backend integration and payment gateway implementation.</p>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#home" class="logo">
+                        <span class="logo-icon material-icons-round">rocket_launch</span>
+                        <span class="logo-text">Anti<span class="accent">Gravity</span></span>
+                    </a>
+                    <p>Pioneering the future of consumer technology. One gadget at a time.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <a href="#home">Home</a>
+                    <a href="#shop">Shop</a>
+                    <a href="#about">About</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms &amp; Conditions</a>
+                    <a href="#">Refund Policy</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+                <div class="footer-social">
+                    <h4>Connect</h4>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook" class="social-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg></a>
+                        <a href="#" aria-label="Twitter / X" class="social-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+                        <a href="#" aria-label="Instagram" class="social-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 01-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 017.8 2m-.2 2A3.6 3.6 0 004 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 003.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 110 2.5 1.25 1.25 0 010-2.5M12 7a5 5 0 110 10 5 5 0 010-10m0 2a3 3 0 100 6 3 3 0 000-6z"/></svg></a>
+                        <a href="#" aria-label="YouTube" class="social-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M10 15l5.19-3L10 9v6m11.56-7.83c.13.47.22 1.1.28 1.9.07.8.1 1.49.1 2.09L22 12c0 2.19-.16 3.8-.44 4.83-.25.9-.83 1.48-1.73 1.73-.47.13-1.33.22-2.65.28-1.3.07-2.49.1-3.59.1L12 19c-4.19 0-6.8-.16-7.83-.44-.9-.25-1.48-.83-1.73-1.73-.13-.47-.22-1.1-.28-1.9-.07-.8-.1-1.49-.1-2.09L2 12c0-2.19.16-3.8.44-4.83.25-.9.83-1.48 1.73-1.73.47-.13 1.33-.22 2.65-.28 1.3-.07 2.49-.1 3.59-.1L12 5c4.19 0 6.8.16 7.83.44.9.25 1.48.83 1.73 1.73z"/></svg></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Google Anti-Gravity Futuristic Gadgets. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================== CART MODAL ===================== -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h3><span class="material-icons-round">shopping_cart</span> Your Cart</h3>
+            <button class="cart-close" id="cartClose" aria-label="Close cart">
+                <span class="material-icons-round">close</span>
+            </button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- Cart items injected by JS -->
+            <div class="cart-empty" id="cartEmpty">
+                <span class="material-icons-round">remove_shopping_cart</span>
+                <p>Your cart is empty</p>
+            </div>
+        </div>
+        <div class="cart-footer" id="cartFooter">
+            <div class="cart-total">
+                <span>Total</span>
+                <span id="cartTotal">$0.00</span>
+            </div>
+            <button class="btn btn-primary btn-full" id="checkoutBtn">
+                <span class="material-icons-round">payment</span> Checkout
+            </button>
+        </div>
+    </aside>
+
+    <!-- ===================== TOAST NOTIFICATION ===================== -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- ===================== CHECKOUT SUCCESS MODAL ===================== -->
+    <div class="modal-overlay" id="successModal">
+        <div class="modal-content">
+            <span class="modal-icon material-icons-round">check_circle</span>
+            <h3>Order Confirmed!</h3>
+            <p>Thank you for your purchase. Your futuristic gadgets are on their way!</p>
+            <p class="modal-note">This is a frontend demonstration. No real transaction has been processed.</p>
+            <button class="btn btn-primary" id="closeModal">Continue Shopping</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
